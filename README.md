@@ -77,6 +77,6 @@ Built with **Flutter + Supabase**
 - Frontend (Web) → Next.js  
 - Mobile App → Flutter  
 - Backend Services → Supabase  
-- ML Prediction API → Python (Flask/Django)
+- ML Prediction API → Python (Flask)
 
 ---
